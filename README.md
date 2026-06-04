@@ -55,7 +55,7 @@ Developed multi-tenant recruitment platform with AI-powered candidate matching u
 *Android App Development*  
 Implemented scalable Android app features and performance optimizations.
 
-### [Eaty-Eat](#)
+### [Eaty-Eat](https://github.com/program-internet-2024/eatyeat-app.git)
 *Food Ordering Web Application*  
 Developed backend and frontend with Laravel and PHP, built API integrations, and managed database functionalities.
 
