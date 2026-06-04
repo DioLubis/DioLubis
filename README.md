@@ -71,9 +71,6 @@ Developed backend and frontend with Laravel and PHP, built API integrations, and
 ![](https://github-profile-trophy.vercel.app/?username=DioLubis&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
-[![](https://komarev.com/ghpvc/?username=DioLubis&icon=0&color=0)](https://visitcount.itsvg.in)
-
----
 
 ## Connect with me
 
