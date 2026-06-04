@@ -63,11 +63,15 @@ Developed backend and frontend with Laravel and PHP, built API integrations, and
 
 ## GitHub Stats
 
-![Followers](https://img.shields.io/github/followers/DioLubis?label=Followers&style=for-the-badge)
-![Repositories](https://img.shields.io/github/repos/DioLubis?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/DioLubis?style=for-the-badge)
-![Commits](https://img.shields.io/github/commit-activity/m/DioLubis?style=for-the-badge)
-![Top Language](https://github-readme-stats.vercel.app/api/top-langs/?username=DioLubis&layout=compact&theme=tokyonight)
+![](https://github-readme-stats.shion.dev/api?username=DioLubis&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=DioLubis&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=DioLubis&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+
+![](https://github-profile-trophy.vercel.app/?username=DioLubis&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=DioLubis&icon=0&color=0)](https://visitcount.itsvg.in)
 
 ---
 
