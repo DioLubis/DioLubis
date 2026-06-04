@@ -64,10 +64,10 @@ Developed backend and frontend with Laravel and PHP, built API integrations, and
 ## GitHub Stats
 
 ![Followers](https://img.shields.io/github/followers/DioLubis?label=Followers&style=for-the-badge)
-![Repos](https://img.shields.io/github/repos/DioLubis?style=for-the-badge)
+![Repositories](https://img.shields.io/github/repos/DioLubis?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/DioLubis?style=for-the-badge)
 ![Commits](https://img.shields.io/github/commit-activity/m/DioLubis?style=for-the-badge)
-![Top Language](https://img.shields.io/github/languages/top/DioLubis?style=for-the-badge)
+![Top Language](https://github-readme-stats.vercel.app/api/top-langs/?username=DioLubis&layout=compact&theme=tokyonight)
 
 ---
 
@@ -77,5 +77,5 @@ Developed backend and frontend with Laravel and PHP, built API integrations, and
 
 ---
 
-## 💡 Fun Fact
+## Fun Fact
 I enjoy combining **AI, web, and mobile tech** to create smooth, interactive digital experiences. I also love experimenting with **animated hero sections** and **dynamic portfolios**.
